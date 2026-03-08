@@ -1,0 +1,21 @@
+input {
+  display: block;
+  width: 20rem;
+  margin: 0.5rem auto;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid #777;
+  border-radius: 0.25rem;
+  background-color: #222;
+  color: #eee;
+  font-size: 1rem;
+  box-sizing: border-box;
+}
+
+input::placeholder {
+  color: #999;
+}
+
+input:focus {
+  border-color: #0f0;
+  outline: none;
+}
